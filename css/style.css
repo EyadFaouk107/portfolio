@@ -1,0 +1,440 @@
+/* start global styles */
+body{
+    padding: 0;
+    margin: 0;
+    background-color: #101e22;
+    color: #fff;
+    text-transform: capitalize;
+    font-family: "Space Grotesk", sans-serif;
+    scroll-behavior: smooth;
+}
+.contanier{
+    width: 70%;
+    margin-left: auto;
+    margin-right: auto;
+    text-align: center;
+}
+@media (max-width:1023px)
+{
+    .contanier{
+        width: 80%;
+    }
+}
+/* mobile nigga */
+@media (max-width:767px)
+{
+    .contanier{
+        width: 90%;
+    }
+}
+.space {
+    height: 170px;
+}
+/* end global styles */
+/* start header */
+header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: relative;
+    margin-top: 20px;
+}
+header::after{
+    content: "";
+    height: 1px;
+    width: 100%;
+    border-bottom: 1px solid #283539;
+    position: absolute;
+    margin-top: 0;
+    bottom: 0;
+}
+.logo{
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+    align-items: center;
+    padding: 0 40px;
+    margin-bottom: 10px;
+}
+.logo h1{
+    margin: 0;
+    font-size: 20px;
+}
+.fa-code{
+    font-size: 25px;
+}
+
+header nav{
+    width: 30%;
+    padding: 0 40px;
+}
+header nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+}
+header nav ul li a{
+    text-decoration: none;
+    color: #c4d5cf;
+    font-size: 15px;
+}
+header nav ul li a:hover{
+    color: #0db9f2;
+}
+@media (max-width: 767px)
+{
+    header nav{
+        display: none;
+    }
+    header .logo{
+        width: 70%;
+        margin-left: auto;
+        margin-right: auto;
+        text-align: center;
+    }
+    .contanier{
+        width: 80%;
+    }
+}
+@media (max-width: 920px)
+{
+    header nav{
+        padding: 0 60px;
+    }
+    .contanier{
+        width: 80%;
+    }
+}
+/* end header */
+/* start hero section */
+.hero{
+    width: 100%;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.text-h{
+    width: 60%;
+    text-align: left;
+}
+.text-h h2{
+    font-size: 48px;
+    margin: 0 0 10px;
+}
+.text-h p{
+    font-size: 18px;
+    color: #c4d5cf;
+    width: 90%;
+    margin: 0 0 20px;
+}
+.text-h button{
+    width: 80%;
+    background: #0db9f2;
+    color: #101e22;
+    font-size: 16px;
+    border: none;
+    padding: 15px 0;
+    border-radius: 5px;
+    text-transform: capitalize;
+    font-weight: 700;
+    cursor: pointer;
+}
+.text-h button:hover{
+    background: #11a8da;
+}
+.pic-h{
+    width: 260px;
+    height: 260px;
+    background: #0f3d4c;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.pic-h i{
+    font-size: 120px;
+}
+
+/* ========== Responsive ========== */
+/* tablets nigga */
+@media (max-width:1023px)
+{
+    .text-h h2{
+        font-size: 35px;
+        margin: 0 0 10px;
+    }
+    .text-h p{
+        font-size: 16px;
+    }
+    .pic-h{
+        width: 220px;
+        height: 220px;
+        background: #0f3d4c;
+        border-radius: 50%;
+        justify-self: center;
+    }
+}
+/* mobile nigga */
+@media (max-width:767px)
+{
+    .text-h{
+        width: 100%;
+        text-align: center;
+    }
+    .text-h h2{
+        font-size: 25px;
+        margin: 0 0 10px;
+    }
+    .text-h p{
+        font-size: 12px;
+    }
+    .pic-h{
+        width: 150px;
+        height: 150px;
+        background: #0f3d4c;
+        border-radius: 50%;
+        margin-left: auto;
+        margin-right: auto;
+    }
+}
+
+
+/* end hero sectoin */
+/* start about me */
+.about {
+    text-align: left;
+    display: flex;
+    flex-direction: column;
+    flex-wrap: wrap;
+    gap: 30px;
+}
+.about .text-a{
+    width: 90%;
+}
+.about .skills{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+.skills .skill{
+    width: 300px;
+    padding: 20px 0;
+    background: #101e22;
+    border: 1px solid #283539;
+    border-radius: 5px;
+    text-align: left;
+    font-size: 20px;
+    text-transform: uppercase;
+    font-weight: 700;
+}
+.skill span i{
+    font-size: 18px;
+    padding: 0 10px;
+}
+
+/* ========== Responsive ========== */
+/* tablets nigga */
+@media (max-width:1023px)
+{
+    .skills .skill{
+        font-size: 16px;
+    }
+    .skill span i{
+        font-size: 12px;
+    }
+    .about .text-a{
+        width: 100%;
+    }
+}
+/* mobile nigga */
+@media (max-width:767px)
+{
+    .skills .skill{
+        font-size: 16px;
+        width: 250px;
+    }
+    .skill span i{
+        font-size: 10px;
+    }
+    .about .text-a{
+        width: 100%;
+    }
+}
+
+
+/* end about me */
+/* start prjects */
+.pro{
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+    justify-content: center;
+    margin: 0;
+}
+.pro .text-p{
+    text-align: left;
+    margin: 0;
+}
+.pro .text-p h3{
+    margin: 0;
+    font-size: 25px;
+    font-weight: 600;
+}
+
+.cards-pro{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 30px;
+    justify-items: center;
+}
+
+.card{
+    width: 300px;
+    height: 350px;
+    text-align: left;
+    border-radius: 5px;
+    border: 1px solid #283539;
+}
+
+.pic-p{
+    background: blue;
+    width: 100%;
+    height: 220px;
+    border-radius: 5px 5px 0 0; 
+}
+.pic-p img{
+    width: 100%;
+    height: 220px;
+}
+.text-p{
+    padding: 0 20px;
+    margin-bottom: 25px;
+}
+.text-p h4{
+    font-size: 20px;
+    font-weight: 700;
+    margin: 0 0 20px;
+    margin-top: 40px;
+}
+.text-p p{
+    font-size: 13px;
+    color: #c4c9cf;
+}
+.button-p{
+    padding: 0 20px;
+    display: flex;
+    gap: 10px;
+}
+.button-p .btn{
+    width: 120px;
+    padding: 10px 0;
+    background: #101e22;
+    border: 1px solid #283539;
+    cursor: pointer;
+    border-radius: 5px;
+}
+.btn:hover{
+    background: #202f33;
+}
+.btn {
+    color: #c4c9cf;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 700;
+    text-transform: capitalize;
+    text-align: center;
+}
+.button-p .special{
+    color: #0db9ec;
+    border: none;
+    background: #0f3d4c;
+}
+.special:hover{
+    background: #114657;
+}
+
+/* end projects */
+/* start contact */
+
+.text-c h3{
+    margin: 0;
+    margin-bottom: 20px;
+    font-size: 25px;
+    font-weight: 700;
+}
+.text-c p{
+    font-size: 16px;
+    color: #c4c9cf;
+}
+.box-c{
+    width: 50%;
+    margin-left: auto;
+    margin-right: auto;
+    padding: 30px 0;
+    border-radius: 5px;
+    border: 1px solid #283539;
+    display: grid;
+    grid-template-columns: repeat(1,1fr);
+    grid-template-rows: repeat(2,1fr);
+    gap: 20px;
+}
+.c a{
+    font-size: 20px;
+    text-decoration: none;
+    color: #0db9ec;
+}
+.icon-c{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+.icon-c a{
+    font-size: 20px;
+    text-decoration: none;
+    color: #0db9ec;
+}
+/* ========== Responsive ========== */
+/* tablets nigga */
+@media (max-width:1023px)
+{   
+    .box-c{
+        width: 70%;
+    }
+}
+/* mobile nigga */
+@media (max-width:767px)
+{
+    .box-c{
+        width: 90%;
+    }
+}
+
+/* end contact */
+/* start footer */
+.line{
+    border-bottom: 1px solid #283539;
+}
+.text-f p{
+    font-size: 16px;
+    font-weight: 600;
+    color: #c4c9cf;
+    margin-top: 40px;
+    margin-bottom: 50px;
+}
+
+@media (max-width:767px)
+{
+    .text-f p{
+        width: 70%;
+        margin-left: auto;
+        margin-right: auto;
+        font-weight: 500;
+    }
+}
+
+/* end footer */
